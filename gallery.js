@@ -1,4 +1,3 @@
-
 const images = [
   {
     preview:
@@ -65,44 +64,38 @@ const images = [
   },
 ];
 
-
 const galleryEl = document.querySelector('.gallery');
 
 if (!galleryEl) {
-  
   console.warn('Gallery container (.gallery) not found in DOM.');
 } else {
-  
   const markup = images
     .map(
-      image => `<li class="gallery-item">
-  <a class="gallery-link" href="${image.original}">
-    <img
-      class="gallery-image"
-      src="${image.preview}"
-      data-source="${image.original}"
-      alt="${escapeHtml(image.description)}"
-    />
-  </a>
-</li>`
+      (image) => `
+      <li class="gallery-item">
+        <a class="gallery-link" href="${image.original}">
+          <img
+            class="gallery-image"
+            src="${image.preview}"
+            data-source="${image.original}"
+            alt="${escapeHtml(image.description)}"
+          />
+        </a>
+      </li>`
     )
     .join('');
 
   galleryEl.innerHTML = markup;
 }
 
-
-
 let instance = null;
 let onKeyDown = null;
 
-galleryEl.addEventListener('click', event => {
-  
+galleryEl.addEventListener('click', (event) => {
   const linkEl = event.target.closest('.gallery-link');
+  if (!linkEl) return;
 
-  if (!linkEl) return; 
-
-  event.preventDefault(); 
+  event.preventDefault();
 
   const imgEl = linkEl.querySelector('.gallery-image');
   if (!imgEl) return;
@@ -110,14 +103,12 @@ galleryEl.addEventListener('click', event => {
   const largeImgSrc = imgEl.dataset.source;
   const altText = imgEl.alt || '';
 
-
   const modalMarkup = `<img src="${largeImgSrc}" alt="${escapeHtml(
     altText
   )}" />`;
 
   instance = basicLightbox.create(modalMarkup, {
-    onShow: (inst) => {
-      
+    onShow: () => {
       onKeyDown = (evt) => {
         if (evt.key === 'Escape' || evt.key === 'Esc') {
           if (instance && instance.visible()) {
@@ -128,7 +119,6 @@ galleryEl.addEventListener('click', event => {
       document.addEventListener('keydown', onKeyDown);
     },
     onClose: () => {
-     
       if (onKeyDown) {
         document.removeEventListener('keydown', onKeyDown);
         onKeyDown = null;
@@ -139,8 +129,6 @@ galleryEl.addEventListener('click', event => {
 
   instance.show();
 });
-
-
 
 function escapeHtml(str) {
   return String(str)
