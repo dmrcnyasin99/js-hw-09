@@ -1,37 +1,30 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>GoIT - JS HW 09 - Gallery</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GoIT - JS HW 08 - Gallery</title>
 
-    <!-- SimpleLightbox CSS -->
+    <!-- basicLightbox CSS -->
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/simplelightbox/2.14.1/simple-lightbox.min.css"
-      integrity="sha512-TT0kxUovpaeZJEArk0HiYVzXNvsNpHZ6TdZ/fYQkaOYVtOuKc9w6TFoOYreHw7qvElxbYs8yTCo9yqc6Twd1Bw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
+      href="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.css"
     />
 
-    <!-- Projenin styles.css dosyası -->
-    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <main>
-      <h1 class="title">Image Gallery — GoIT JS HW 09</h1>
+      <h1 class="title">Image Gallery — GoIT JS HW 08</h1>
+
+      <!-- JS dolduracak -->
       <ul class="gallery"></ul>
     </main>
 
-    <!-- SimpleLightbox JS -->
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/simplelightbox/2.14.1/simple-lightbox.min.js"
-      integrity="sha512-JX6kwBp2WY7rK/8r1Lqeu3K1k2pjWmeDLGtHV+7u0FXrDfhqfKueDmF61tcFL7vZr/S22GQGx4LDWPTpClc46w=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    ></script>
+    <!-- basicLightbox JS -->
+    <script src="https://cdn.jsdelivr.net/npm/basiclightbox@5.0.4/dist/basicLightbox.min.js"></script>
 
-    <!-- Projenin JS dosyası, type module ile import edilen -->
-    <script type="module" src="../js/gallery.js"></script>
+    <!-- kendi JS dosyan -->
+    <script src="gallery.js" type="module"></script>
   </body>
 </html>
