@@ -1,25 +1,16 @@
 {
   "name": "goit-js-hw-09",
   "version": "1.0.0",
-  "description": "",
-  "main": "gallery.js",
+  "private": true,
+  "type": "module",
   "scripts": {
     "dev": "vite",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/dmrcnyasin99/goit-js-hw-08.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/dmrcnyasin99/goit-js-hw-08/issues"
-  },
-  "homepage": "https://github.com/dmrcnyasin99/goit-js-hw-08#readme",
   "dependencies": {
+    "@vimeo/player": "^2.26.0",
+    "lodash.throttle": "^4.1.1",
     "simplelightbox": "^2.14.3"
   },
   "devDependencies": {
