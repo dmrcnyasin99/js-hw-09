@@ -1,3 +1,4 @@
+
 {
   "name": "goit-js-hw-09",
   "version": "1.0.0",
@@ -5,7 +6,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build --base=/js-hw-09/",
     "preview": "vite preview"
   },
   "repository": {
@@ -19,7 +20,7 @@
   "bugs": {
     "url": "https://github.com/dmrcnyasin99/js-hw-09/issues"
   },
-  "homepage": "https://github.com/dmrcnyasin99/js-hw-09#readme",
+  "homepage": "https://dmrcnyasin99.github.io/js-hw-09/",
   "dependencies": {
     "simplelightbox": "^2.14.3",
     "vite": "^8.4.0"
